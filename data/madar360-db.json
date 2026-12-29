@@ -1,0 +1,122 @@
+{
+  "leads": [
+    {
+      "id": "lead-d895443f",
+      "name": "asdf",
+      "phone": "asdfasdf",
+      "email": "aa2@gmail.com",
+      "company": "",
+      "industry": "العقارات والتطوير العقاري",
+      "budget": "20k-60k",
+      "source": "contact",
+      "status": "new",
+      "services": [
+        "performance-marketing"
+      ],
+      "message": "",
+      "createdAt": "2026-12-05T22:33:42.656Z",
+      "updatedAt": "2026-12-05T22:33:42.656Z"
+    },
+    {
+      "id": "lead-60fb645b",
+      "name": "يبلء",
+      "phone": "يبفل",
+      "email": "ayakout228@gmail.com",
+      "company": "ءيبل",
+      "industry": "التعليم والأكاديميات والـ EdTech",
+      "budget": "20k-60k",
+      "source": "contact",
+      "status": "new",
+      "services": [
+        "performance-marketing"
+      ],
+      "message": "",
+      "createdAt": "2026-12-05T22:30:41.395Z",
+      "updatedAt": "2026-12-05T22:30:41.395Z"
+    },
+    {
+      "id": "lead-seed-101",
+      "name": "م. حسام الدين سليمان",
+      "phone": "+20 100 451 8820",
+      "email": "hossam@landmark-eg.com",
+      "company": "لاند مارك العقارية — التجمع الخامس",
+      "industry": "العقارات والتطوير العقاري",
+      "budget": "150,000+ EGP/mo",
+      "source": "package_estimator",
+      "status": "proposal_sent",
+      "services": [
+        "performance-marketing",
+        "media-production",
+        "web-ecommerce-martech",
+        "offline-pr-events"
+      ],
+      "estimatedMonthlyEgp": 118000,
+      "message": "نجهز لإطلاق المرحلة الجديدة في التجمع الخامس ونحتاج حملة 360° تشمل التصوير، الإعلانات الممولة، وربط الـ CRM.",
+      "notes": "تم إرسال العرض الفني والمالي — ميعاد المتابعة الخميس 2 ظهرًا.",
+      "createdAt": "2026-12-02T11:20:00.000Z",
+      "updatedAt": "2026-12-03T14:10:00.000Z"
+    },
+    {
+      "id": "lead-seed-102",
+      "name": "سارة محمود طه",
+      "phone": "+20 111 908 3341",
+      "email": "sara@nilethread.eg",
+      "company": "Nile Thread Fashion",
+      "industry": "المتاجر الإلكترونية والأزياء",
+      "budget": "20,000 - 60,000 EGP/mo",
+      "source": "marketing_audit",
+      "status": "contacted",
+      "services": [
+        "media-production",
+        "performance-marketing",
+        "web-ecommerce-martech"
+      ],
+      "auditScore": 52,
+      "message": "تم إكمال اختبار الصحة التسويقية (52/100) — الأولوية تقليل مرتجعات الـ COD وتوسيع إعلانات TikTok UGC.",
+      "notes": "تحتاج ربط Shopify مع Bosta وتأكيد واتساب.",
+      "createdAt": "2026-12-03T16:45:00.000Z",
+      "updatedAt": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "id": "lead-seed-103",
+      "name": "د. شريف عبد العزيز",
+      "phone": "+20 122 617 4409",
+      "email": "dr.sherif@zayedsmile.eg",
+      "company": "عيادات زايد سمايل للأسنان",
+      "industry": "العيادات والمراكز الطبية",
+      "budget": "20,000 - 60,000 EGP/mo",
+      "source": "contact",
+      "status": "new",
+      "services": [
+        "seo-geo",
+        "social-media-content",
+        "media-production"
+      ],
+      "message": "مهتمين بباقة تصدر خرائط جوجل وتصوير فيديوهات قصيرة للأطباء في فرعي الشيخ زايد والمهندسين.",
+      "createdAt": "2026-12-04T19:15:00.000Z",
+      "updatedAt": "2026-12-04T19:15:00.000Z"
+    },
+    {
+      "id": "lead-seed-104",
+      "name": "خالد العقاد",
+      "phone": "+20 109 332 7105",
+      "email": "k.elakkad@deltapack-eg.com",
+      "company": "دلتا باك للصناعات — العاشر من رمضان",
+      "industry": "الشركات والمصانع B2B",
+      "budget": "60,000 - 150,000 EGP/mo",
+      "source": "contact",
+      "status": "won",
+      "services": [
+        "strategy-research",
+        "web-ecommerce-martech",
+        "seo-geo"
+      ],
+      "estimatedMonthlyEgp": 65000,
+      "message": "تطوير موقع تصديري بالإنجليزية والعربية وحملة LinkedIn لفتح أسواق الخليج.",
+      "notes": "تم توقيع العقد وبدء مرحلة الاستراتيجية.",
+      "createdAt": "2026-11-26T10:00:00.000Z",
+      "updatedAt": "2026-12-01T15:00:00.000Z"
+    }
+  ],
+  "dynamicPosts": []
+}
